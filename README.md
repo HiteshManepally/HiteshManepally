@@ -27,7 +27,7 @@ I enjoy solving challenging problems, exploring new technologies, and want to bu
 ### Languages
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python&logoColor=yellow)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ### Tools & Technologies
 
@@ -37,7 +37,7 @@ I enjoy solving challenging problems, exploring new technologies, and want to bu
 
 ### Exploring Next
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python&logoColor=yellow)
 
 ---
 
